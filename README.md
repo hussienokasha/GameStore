@@ -120,24 +120,7 @@ The API will be available at `https://localhost:7000` (or the configured port).
 - `PUT /api/orderitems/{id}` - Update an order item
 - `DELETE /api/orderitems/{id}` - Delete an order item
 
-## 🔧 Configuration
 
-### appsettings.json
-
-```json
-{
-  "Logging": {
-    "LogLevel": {
-      "Default": "Information",
-      "Microsoft.AspNetCore": "Warning"
-    }
-  },
-  "AllowedHosts": "*",
-  "ConnectionStrings": {
-    "GameStoreDB": "your_connection_string_here"
-  }
-}
-```
 
 ### appsettings.Development.json
 
@@ -172,28 +155,4 @@ The database includes the following main entities:
 - **Orders** - Customer orders
 - **OrderItems** - Items within orders
 
-## 📄 License
 
-This project is licensed under the MIT License - see the LICENSE file for details.
-
-## 👤 Author
-
-- **Hussein** - Initial development
-
-## 🤝 Contributing
-
-Contributions are welcome! Please feel free to submit a Pull Request.
-
-1. Fork the repository
-2. Create your feature branch (`git checkout -b feature/AmazingFeature`)
-3. Commit your changes (`git commit -m 'Add some AmazingFeature'`)
-4. Push to the branch (`git push origin feature/AmazingFeature`)
-5. Open a Pull Request
-
-## 📞 Support
-
-For support, email your-email@example.com or open an issue on GitHub.
-
----
-
-**Made with ❤️ by Hussein**
